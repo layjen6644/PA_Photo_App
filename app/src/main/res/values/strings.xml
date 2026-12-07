@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">PA Photo Gallery</string>
+    <string name="gallery_title">My Photo Gallery</string>
+    <string name="created_by">Created by Layla Jenkins</string>
+    <string name="txt_snack1">Snack 1</string>
+    <string name="txt_snack2">Snack 2</string>
+    <string name="txt_snack3">Snack 3</string>
+    <string name="txt_snack4">Snack 4</string>
+    <string name="txt_snack5">Snack 5</string>
+    <string name="txt_snack6">Snack 6</string>
+    <string name="image_selected">Selected Image</string>
+</resources>
